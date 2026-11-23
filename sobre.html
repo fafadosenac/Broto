@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Sobre — Broto</title>
+  <!-- Fontes do Google Fonts para o estilo fofo + pixelado -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@500;700;800&family=Silkscreen:wght@400;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="sobre.css">
+</head>
+<body>
+
+  <!-- CABEÇALHO (Com "Sobre" marcada como página ativa) -->
+  <header class="site-header">
+    <a href="index.html" class="logo" aria-label="Página Inicial Broto">
+      <img src="assets/logo/SVG/logo.svg" alt="Logo Broto">
+    </a>
+
+    <input type="checkbox" id="menu-checkbox" class="menu-checkbox">
+    <label for="menu-checkbox" class="menu-toggle" aria-label="Abrir menu">
+      <span></span>
+      <span></span>
+      <span></span>
+    </label>
+
+    <nav class="nav-pill">
+      <ul class="nav-list">
+        <li><a href="index.html">Página Inicial</a></li>
+        <li><a href="midia.html">Mídia</a></li>
+        <li><a href="atualizacoes.html">Atualizações</a></li>
+        <li><a href="desenvolvedor.html">Desenvolvedor</a></li>
+        <li><a href="noticias.html">Notícias</a></li>
+        <li><a href="sobre.html" class="active">Sobre</a></li>
+        <li><a href="faq.html">FAQ</a></li>
+        <li><a href="suporte.html">Suporte</a></li>
+        <li><a href="artes.html">Artes de Fã</a></li>
+        <li><a href="comprar.html" class="nav-buy">Comprar</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <!-- CONTEÚDO PRINCIPAL DA PÁGINA SOBRE -->
+  <main class="main-container">
+
+    <section class="about-showcase" aria-label="Sobre o jogo Broto">
+      <!-- Imagem ilustrada à esquerda (baseada no wireframe) -->
+      <div class="about-media-frame">
+        <!-- 
+          DICA: Quando tiver uma arte promocional ou screenshot de gameplay, substitua a div .about-placeholder por:
+          <img src="assets/sobre-gameplay.png" alt="Gameplay de Broto" class="about-img-real">
+        -->
+        <div class="about-placeholder">
+          <div class="about-cloud ac-1"></div>
+          <div class="about-cloud ac-2"></div>
+          <div class="about-hills">
+            <div class="a-hill ah-back"></div>
+            <div class="a-hill ah-front"></div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Texto à direita (Sobre + Resumo e Explicação sobre a Gameplay) -->
+      <div class="about-content">
+        <h1 class="about-title">Sobre</h1>
+        <div class="about-card">
+          <p>
+            <strong>Resumo e Explicação sobre a Gameplay</strong> — Detalhe aqui como funciona a jornada de Broto: explorar biomas em estilo 3D pixelado fofo, interagir com o ambiente e desvendar os mistérios que aconteceram enquanto o robô estava desligado.
+          </p>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- RODAPÉ -->
+  <footer class="site-footer">
+    <p>© 2026 Nollag. Todos os direitos reservados</p>
+  </footer>
+
+</body>
+</html>

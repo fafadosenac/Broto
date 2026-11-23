@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Comprar — Broto</title>
+  <!-- Fontes do Google Fonts para o estilo fofo + pixelado -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@500;700;800&family=Silkscreen:wght@400;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="comprar.css">
+</head>
+<body>
+
+  <!-- CABEÇALHO (Com "Comprar" marcada como página ativa) -->
+  <header class="site-header">
+    <a href="index.html" class="logo" aria-label="Página Inicial Broto">
+      <img src="assets/logo/SVG/logo.svg" alt="Logo Broto">
+    </a>
+
+    <input type="checkbox" id="menu-checkbox" class="menu-checkbox">
+    <label for="menu-checkbox" class="menu-toggle" aria-label="Abrir menu">
+      <span></span>
+      <span></span>
+      <span></span>
+    </label>
+
+    <nav class="nav-pill">
+      <ul class="nav-list">
+        <li><a href="index.html">Página Inicial</a></li>
+        <li><a href="midia.html">Mídia</a></li>
+        <li><a href="atualizacoes.html">Atualizações</a></li>
+        <li><a href="desenvolvedor.html">Desenvolvedor</a></li>
+        <li><a href="noticias.html">Notícias</a></li>
+        <li><a href="sobre.html">Sobre</a></li>
+        <li><a href="faq.html">FAQ</a></li>
+        <li><a href="suporte.html">Suporte</a></li>
+        <li><a href="artes.html">Artes de Fã</a></li>
+        <li><a href="comprar.html" class="nav-buy active">Comprar</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <!-- CONTEÚDO PRINCIPAL DA PÁGINA DE COMPRA -->
+  <main class="main-container">
+
+    <section class="buy-section" aria-label="Plataformas disponíveis para compra">
+      <h1 class="buy-heading">Plataformas disponíveis para compra</h1>
+
+      <div class="buy-platforms">
+        
+        <!-- Card itch.io (Baseado no wireframe) -->
+        <a href="https://itch.io" target="_blank" rel="noopener noreferrer" class="platform-card">
+          <div class="platform-icon">
+            <!-- Substitua pelo caminho do seu ícone local do itch.io -->
+            <img src="assets/itchdotio_icon.png" alt="Logo itch.io">
+          </div>
+          <span class="platform-name">itch.io</span>
+        </a>
+
+      </div>
+    </section>
+
+  </main>
+
+  <!-- RODAPÉ -->
+  <footer class="site-footer">
+    <p>© 2026 Nollag. Todos os direitos reservados</p>
+  </footer>
+
+</body>
+</html>

@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Desenvolvedor — Broto</title>
+  <!-- Fontes do Google Fonts para o estilo fofo + pixelado -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@500;700;800&family=Silkscreen:wght@400;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="desenvolvedor.css">
+</head>
+<body>
+
+  <!-- CABEÇALHO (Com "Desenvolvedor" marcada como página ativa) -->
+  <header class="site-header">
+    <a href="index.html" class="logo" aria-label="Página Inicial Broto">
+      <img src="assets/logo/SVG/logo.svg" alt="Logo Broto">
+    </a>
+
+    <input type="checkbox" id="menu-checkbox" class="menu-checkbox">
+    <label for="menu-checkbox" class="menu-toggle" aria-label="Abrir menu">
+      <span></span>
+      <span></span>
+      <span></span>
+    </label>
+
+    <nav class="nav-pill">
+      <ul class="nav-list">
+        <li><a href="index.html">Página Inicial</a></li>
+        <li><a href="midia.html">Mídia</a></li>
+        <li><a href="atualizacoes.html">Atualizações</a></li>
+        <li><a href="desenvolvedor.html" class="active">Desenvolvedor</a></li>
+        <li><a href="noticias.html">Notícias</a></li>
+        <li><a href="sobre.html">Sobre</a></li>
+        <li><a href="faq.html">FAQ</a></li>
+        <li><a href="suporte.html">Suporte</a></li>
+        <li><a href="artes.html">Artes de Fã</a></li>
+        <li><a href="comprar.html" class="nav-buy">Comprar</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <!-- CONTEÚDO PRINCIPAL DA PÁGINA DO DESENVOLVEDOR -->
+  <main class="main-container">
+
+    <section class="dev-profile" aria-label="Perfil do Desenvolvedor">
+      <!-- Retrato / Avatar quadrado à esquerda (baseado no wireframe) -->
+      <div class="dev-avatar-frame">
+        <!-- 
+          DICA: Quando tiver sua foto ou avatar pixelado/3D, substitua a div .dev-avatar-placeholder por:
+          <img src="assets/avatar-dev.png" alt="Avatar do Desenvolvedor" class="dev-avatar-real">
+        -->
+        <div class="dev-avatar-placeholder">
+          <div class="dev-cloud"></div>
+          <div class="dev-hills">
+            <div class="d-hill dh-back"></div>
+            <div class="d-hill dh-front"></div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Informações à direita (Nome/Apelido + Sobre o Desenvolvedor) -->
+      <div class="dev-info">
+        <h1 class="dev-name">Nome/Apelido</h1>
+        <p class="dev-bio">
+          Sobre o Desenvolvedor — Conte aqui um pouco sobre sua trajetória na criação de jogos indie, o que inspirou o universo 3D pixelado fofo de <strong>Broto</strong> e o trabalho no estúdio Nollag.
+        </p>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- RODAPÉ -->
+  <footer class="site-footer">
+    <p>© 2026 Nollag. Todos os direitos reservados</p>
+  </footer>
+
+</body>
+</html>

@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>FAQ — Broto</title>
+  <!-- Fontes do Google Fonts para o estilo fofo + pixelado -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@500;700;800&family=Silkscreen:wght@400;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="faq.css">
+</head>
+<body>
+
+  <!-- CABEÇALHO (Com "FAQ" marcada como página ativa) -->
+  <header class="site-header">
+    <a href="index.html" class="logo" aria-label="Página Inicial Broto">
+      <img src="assets/logo/SVG/logo.svg" alt="Logo Broto">
+    </a>
+
+    <input type="checkbox" id="menu-checkbox" class="menu-checkbox">
+    <label for="menu-checkbox" class="menu-toggle" aria-label="Abrir menu">
+      <span></span>
+      <span></span>
+      <span></span>
+    </label>
+
+    <nav class="nav-pill">
+      <ul class="nav-list">
+        <li><a href="index.html">Página Inicial</a></li>
+        <li><a href="midia.html">Mídia</a></li>
+        <li><a href="atualizacoes.html">Atualizações</a></li>
+        <li><a href="desenvolvedor.html">Desenvolvedor</a></li>
+        <li><a href="noticias.html">Notícias</a></li>
+        <li><a href="sobre.html">Sobre</a></li>
+        <li><a href="faq.html" class="active">FAQ</a></li>
+        <li><a href="suporte.html">Suporte</a></li>
+        <li><a href="artes.html">Artes de Fã</a></li>
+        <li><a href="comprar.html" class="nav-buy">Comprar</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <!-- CONTEÚDO PRINCIPAL DA PÁGINA DE FAQ -->
+  <main class="main-container">
+
+    <section class="faq-section" aria-label="Perguntas Frequentes">
+      <h1 class="faq-heading">Alguma duvida?</h1>
+
+      <div class="faq-list">
+
+        <!-- Pergunta 1 (Baseada no seu wireframe) -->
+        <details class="faq-item">
+          <summary class="faq-question">
+            <span>Quando o jogo irá lançar?</span>
+            <span class="faq-plus" aria-hidden="true">+</span>
+          </summary>
+          <div class="faq-answer">
+            <p>
+              <strong>Broto</strong> está previsto para ser lançado em 2026! Acompanhe a aba de <em>Atualizações</em> e <em>Notícias</em> para ficar por dentro da data exata.
+            </p>
+          </div>
+        </details>
+
+        <!-- Pergunta 2 (Baseada no seu wireframe) -->
+        <details class="faq-item">
+          <summary class="faq-question">
+            <span>Em quais plataformas o jogo irá lançar?</span>
+            <span class="faq-plus" aria-hidden="true">+</span>
+          </summary>
+          <div class="faq-answer">
+            <p>
+              Inicialmente o jogo será lançado para PC (Windows), com suporte completo para teclado, mouse e controles.
+            </p>
+          </div>
+        </details>
+
+        <!-- Pergunta 3 (Baseada no seu wireframe) -->
+        <details class="faq-item">
+          <summary class="faq-question">
+            <span>Terá para console?</span>
+            <span class="faq-plus" aria-hidden="true">+</span>
+          </summary>
+          <div class="faq-answer">
+            <p>
+              Sim, temos planos de levar a aventura de <strong>Broto</strong> para consoles após o lançamento da versão de PC!
+            </p>
+          </div>
+        </details>
+
+      </div>
+    </section>
+
+  </main>
+
+  <!-- RODAPÉ -->
+  <footer class="site-footer">
+    <p>© 2026 Nollag. Todos os direitos reservados</p>
+  </footer>
+
+</body>
+</html>

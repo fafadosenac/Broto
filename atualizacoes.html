@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Atualizações — Broto</title>
+  <!-- Fontes do Google Fonts para o estilo fofo + pixelado -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@500;700;800&family=Silkscreen:wght@400;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="atualizaoes.css">
+</head>
+<body>
+
+  <!-- CABEÇALHO (Com "Atualizações" marcada como página ativa) -->
+  <header class="site-header">
+    <a href="index.html" class="logo" aria-label="Página Inicial Broto">
+      <img src="assets/logo/SVG/logo.svg" alt="Logo Broto">
+    </a>
+
+    <input type="checkbox" id="menu-checkbox" class="menu-checkbox">
+    <label for="menu-checkbox" class="menu-toggle" aria-label="Abrir menu">
+      <span></span>
+      <span></span>
+      <span></span>
+    </label>
+
+    <nav class="nav-pill">
+      <ul class="nav-list">
+        <li><a href="index.html">Página Inicial</a></li>
+        <li><a href="midia.html">Mídia</a></li>
+        <li><a href="atualizacoes.html" class="active">Atualizações</a></li>
+        <li><a href="desenvolvedor.html">Desenvolvedor</a></li>
+        <li><a href="noticias.html">Notícias</a></li>
+        <li><a href="sobre.html">Sobre</a></li>
+        <li><a href="faq.html">FAQ</a></li>
+        <li><a href="suporte.html">Suporte</a></li>
+        <li><a href="artes.html">Artes de Fã</a></li>
+        <li><a href="comprar.html" class="nav-buy">Comprar</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <!-- CONTEÚDO PRINCIPAL DA PÁGINA DE ATUALIZAÇÕES -->
+  <main class="main-container">
+
+    <!-- CARTÃO DE ATUALIZAÇÃO 1 (Baseado no seu wireframe) -->
+    <article class="update-card">
+      <header class="update-header">
+        <time datetime="2026-11-23" class="update-date">Data da Publicação</time>
+      </header>
+
+      <div class="update-body">
+        <!-- Miniatura da Atualização (esquerda) -->
+        <div class="update-media">
+          <!-- 
+            DICA: Quando tiver uma imagem real para o patch/update, substitua a div .update-thumb por:
+            <img src="assets/update-1.png" alt="Imagem da atualização" class="update-img-real">
+          -->
+          <div class="update-thumb">
+            <div class="mini-cloud c1"></div>
+            <div class="mini-cloud c2"></div>
+            <div class="mini-hills">
+              <div class="m-hill mh-back"></div>
+              <div class="m-hill mh-mid"></div>
+              <div class="m-hill mh-front"></div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Texto da Atualização (direita) -->
+        <div class="update-content">
+          <h2 class="update-title">Título</h2>
+          <p class="update-subject">
+            Assunto — Descreva aqui as novidades da versão, melhorias no mundo de Broto, novos itens agrícolas ou correções de bugs.
+          </p>
+        </div>
+      </div>
+    </article>
+
+    <!-- 
+      DICA: Para adicionar novas atualizações no futuro, basta copiar e colar 
+      o bloco <article class="update-card">...</article> acima!
+    -->
+
+  </main>
+
+  <!-- RODAPÉ -->
+  <footer class="site-footer">
+    <p>© 2026 Nollag. Todos os direitos reservados</p>
+  </footer>
+
+</body>
+</html>

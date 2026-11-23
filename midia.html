@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Mídia — Broto</title>
+  <!-- Fontes do Google Fonts para o estilo fofo + pixelado -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@500;700;800&family=Silkscreen:wght@400;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="midia.css">
+</head>
+<body>
+
+  <!-- CABEÇALHO (Com "Mídia" marcada como página ativa) -->
+  <header class="site-header">
+    <a href="index.html" class="logo" aria-label="Página Inicial Broto">
+      <img src="assets/logo/SVG/logo.svg" alt="Logo Broto">
+    </a>
+
+    <input type="checkbox" id="menu-checkbox" class="menu-checkbox">
+    <label for="menu-checkbox" class="menu-toggle" aria-label="Abrir menu">
+      <span></span>
+      <span></span>
+      <span></span>
+    </label>
+
+    <nav class="nav-pill">
+      <ul class="nav-list">
+        <li><a href="index.html">Página Inicial</a></li>
+        <li><a href="midia.html" class="active">Mídia</a></li>
+        <li><a href="atualizacoes.html">Atualizações</a></li>
+        <li><a href="desenvolvedor.html">Desenvolvedor</a></li>
+        <li><a href="noticias.html">Notícias</a></li>
+        <li><a href="sobre.html">Sobre</a></li>
+        <li><a href="faq.html">FAQ</a></li>
+        <li><a href="suporte.html">Suporte</a></li>
+        <li><a href="artes.html">Artes de Fã</a></li>
+        <li><a href="comprar.html" class="nav-buy">Comprar</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <!-- CONTEÚDO PRINCIPAL DA PÁGINA DE MÍDIA -->
+  <main class="main-container">
+
+    <!-- SEÇÃO 1: GALERIA DE FOTOS / CAPTURAS DE TELA -->
+    <section class="media-group-card" aria-label="Galeria de Fotos">
+      <div class="media-grid">
+        
+        <!-- Foto 1 -->
+        <article class="media-item">
+          <!-- 
+            DICA: Quando tiver as capturas do jogo, substitua a div .media-thumb por:
+            <img src="assets/foto1.png" alt="Broto explorando o campo" class="media-real">
+          -->
+          <div class="media-thumb">
+            <div class="mini-cloud c1"></div>
+            <div class="mini-cloud c2"></div>
+            <span class="media-label">foto1</span>
+            <div class="mini-hills">
+              <div class="m-hill mh-back"></div>
+              <div class="m-hill mh-mid"></div>
+              <div class="m-hill mh-front"></div>
+            </div>
+          </div>
+        </article>
+
+        <!-- Foto 2 -->
+        <article class="media-item">
+          <div class="media-thumb">
+            <div class="mini-cloud c1"></div>
+            <div class="mini-cloud c2"></div>
+            <span class="media-label">foto2</span>
+            <div class="mini-hills">
+              <div class="m-hill mh-back"></div>
+              <div class="m-hill mh-mid"></div>
+              <div class="m-hill mh-front"></div>
+            </div>
+          </div>
+        </article>
+
+        <!-- Foto 3 -->
+        <article class="media-item">
+          <div class="media-thumb">
+            <div class="mini-cloud c1"></div>
+            <div class="mini-cloud c2"></div>
+            <span class="media-label">foto3</span>
+            <div class="mini-hills">
+              <div class="m-hill mh-back"></div>
+              <div class="m-hill mh-mid"></div>
+              <div class="m-hill mh-front"></div>
+            </div>
+          </div>
+        </article>
+
+      </div>
+    </section>
+
+    <!-- SEÇÃO 2: GALERIA DE VÍDEOS / GAMEPLAYS -->
+    <section class="media-group-card" aria-label="Galeria de Vídeos">
+      <div class="media-grid">
+        
+        <!-- Vídeo 1 -->
+        <article class="media-item">
+          <!-- 
+            DICA: Para vídeos reais, você pode usar <video controls class="media-real"> ou <iframe> do YouTube
+          -->
+          <div class="media-thumb is-video">
+            <div class="mini-cloud c1"></div>
+            <div class="mini-cloud c2"></div>
+            <span class="mini-play" aria-hidden="true">▶</span>
+            <span class="media-label">video1</span>
+            <div class="mini-hills">
+              <div class="m-hill mh-back"></div>
+              <div class="m-hill mh-mid"></div>
+              <div class="m-hill mh-front"></div>
+            </div>
+          </div>
+        </article>
+
+        <!-- Vídeo 2 -->
+        <article class="media-item">
+          <div class="media-thumb is-video">
+            <div class="mini-cloud c1"></div>
+            <div class="mini-cloud c2"></div>
+            <span class="mini-play" aria-hidden="true">▶</span>
+            <span class="media-label">video2</span>
+            <div class="mini-hills">
+              <div class="m-hill mh-back"></div>
+              <div class="m-hill mh-mid"></div>
+              <div class="m-hill mh-front"></div>
+            </div>
+          </div>
+        </article>
+
+        <!-- Vídeo 3 -->
+        <article class="media-item">
+          <div class="media-thumb is-video">
+            <div class="mini-cloud c1"></div>
+            <div class="mini-cloud c2"></div>
+            <span class="mini-play" aria-hidden="true">▶</span>
+            <span class="media-label">video3</span>
+            <div class="mini-hills">
+              <div class="m-hill mh-back"></div>
+              <div class="m-hill mh-mid"></div>
+              <div class="m-hill mh-front"></div>
+            </div>
+          </div>
+        </article>
+
+      </div>
+    </section>
+
+  </main>
+
+  <!-- RODAPÉ -->
+  <footer class="site-footer">
+    <p>© 2026 Nollag. Todos os direitos reservados</p>
+  </footer>
+
+</body>
+</html>
