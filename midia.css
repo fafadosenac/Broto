@@ -57,23 +57,19 @@ body {
   align-items: center;
   justify-content: center;
   flex-shrink: 0;
-  background-color: var(--surface);
-  border: 2px solid var(--border-soft);
-  border-radius: 16px;
-  padding: 8px;
-  box-shadow: 0 4px 0 var(--border-soft);
+  border-radius: 50px;
+  background-color: rgb(255, 255, 255);
   transition: transform 0.15s ease, box-shadow 0.15s ease;
 }
 
 .logo img {
-  height: 36px;
+  height: 90px;
   width: auto;
   display: block;
 }
 
 .logo:hover {
   transform: translateY(-2px);
-  box-shadow: 0 6px 0 var(--border-soft);
 }
 
 .nav-pill {
@@ -364,7 +360,6 @@ body {
   aspect-ratio: 16 / 10;
   border-radius: 12px;
   overflow: hidden;
-  background: linear-gradient(180deg, var(--sky-top) 0%, var(--sky-bottom) 75%);
   display: flex;
   align-items: center;
   padding: 0 14px;
@@ -539,4 +534,216 @@ body {
   .media-grid {
     grid-template-columns: 1fr;
   }
+}
+
+/* =========================================
+   CARROSSEL LIGHTBOX (100% PURO CSS)
+   ========================================= */
+.lb-radio {
+  display: none;
+}
+
+.media-item {
+  display: block;
+  cursor: pointer;
+}
+
+/* Fundo escurecido */
+.lightbox-overlay {
+  position: fixed;
+  inset: 0;
+  z-index: 999;
+  display: none;
+  align-items: center;
+  justify-content: center;
+  padding: 24px;
+}
+
+/* Área clicável fora do modal para fechar */
+.lightbox-backdrop {
+  position: absolute;
+  inset: 0;
+  background-color: rgba(32, 42, 27, 0.82);
+  backdrop-filter: blur(4px);
+  cursor: pointer;
+}
+
+/* Abre o modal de FOTOS quando qualquer radio de foto estiver marcado */
+#foto-1:checked ~ .lb-fotos,
+#foto-2:checked ~ .lb-fotos,
+#foto-3:checked ~ .lb-fotos {
+  display: flex;
+  animation: fadeIn 0.18s ease;
+}
+
+/* Abre o modal de VÍDEOS quando qualquer radio de vídeo estiver marcado */
+#video-1:checked ~ .lb-videos,
+#video-2:checked ~ .lb-videos,
+#video-3:checked ~ .lb-videos {
+  display: flex;
+  animation: fadeIn 0.18s ease;
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+
+/* Janela centralizada na tela */
+.lightbox-modal {
+  position: relative;
+  z-index: 2;
+  width: 100%;
+  max-width: 960px;
+  background-color: var(--surface);
+  border: 3px solid var(--text-main);
+  border-radius: 28px;
+  padding: 20px;
+  box-shadow: 0 10px 0 var(--text-main);
+}
+
+/* Esconde todos os slides por padrão e exibe apenas o selecionado */
+.lb-slide {
+  display: none;
+  flex-direction: column;
+  gap: 14px;
+}
+
+#foto-1:checked ~ .lb-fotos .slide-1,
+#foto-2:checked ~ .lb-fotos .slide-2,
+#foto-3:checked ~ .lb-fotos .slide-3,
+#video-1:checked ~ .lb-videos .slide-1,
+#video-2:checked ~ .lb-videos .slide-2,
+#video-3:checked ~ .lb-videos .slide-3 {
+  display: flex;
+}
+
+/* Palco grande centralizado */
+.lightbox-stage {
+  width: 100%;
+  aspect-ratio: 16 / 9;
+  max-height: 72vh;
+  background-color: #1c2219;
+  border-radius: 18px;
+  border: 2.5px solid var(--border-soft);
+  overflow: hidden;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.lightbox-stage img,
+.lightbox-stage video,
+.lightbox-stage iframe {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  border: none;
+  display: block;
+}
+
+/* Placeholder ampliado enquanto não houver imagem/vídeo real */
+.lightbox-stage .media-thumb {
+  width: 100%;
+  height: 100%;
+  aspect-ratio: auto;
+  border-radius: 0;
+  justify-content: center;
+}
+
+.lightbox-stage .media-label {
+  font-size: 24px;
+  padding: 10px 20px;
+}
+
+/* Botão Fechar (X) */
+.lightbox-close {
+  position: absolute;
+  top: -16px;
+  right: -16px;
+  z-index: 10;
+  width: 42px;
+  height: 42px;
+  border-radius: 50%;
+  background-color: #ff6b6b;
+  color: #ffffff;
+  border: 3px solid var(--text-main);
+  box-shadow: 0 4px 0 var(--text-main);
+  font-family: var(--font-pixel);
+  font-size: 16px;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: transform 0.12s ease;
+}
+
+.lightbox-close:hover {
+  transform: scale(1.08);
+}
+
+/* Setas de navegação */
+.lightbox-nav {
+  position: absolute;
+  top: 46%;
+  transform: translateY(-50%);
+  z-index: 10;
+  width: 48px;
+  height: 48px;
+  border-radius: 50%;
+  background-color: var(--green-mid);
+  color: #ffffff;
+  border: 3px solid var(--text-main);
+  box-shadow: 0 4px 0 var(--text-main);
+  font-family: var(--font-pixel);
+  font-size: 16px;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  user-select: none;
+  transition: transform 0.12s ease, background-color 0.12s ease;
+}
+
+.lightbox-nav:hover {
+  background-color: #8bc636;
+  transform: translateY(-50%) scale(1.08);
+}
+
+.lightbox-nav.prev { left: -22px; }
+.lightbox-nav.next { right: -22px; }
+
+/* Rodapé do modal */
+.lightbox-footer {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 8px;
+}
+
+.lightbox-caption {
+  font-weight: 800;
+  font-size: 16px;
+  color: var(--text-main);
+}
+
+.lightbox-counter {
+  font-family: var(--font-pixel);
+  font-size: 14px;
+  background-color: #eef8df;
+  color: var(--green-dark);
+  padding: 4px 12px;
+  border-radius: 999px;
+  border: 2px solid var(--green-light);
+}
+
+@media (max-width: 680px) {
+  .lightbox-nav {
+    width: 40px;
+    height: 40px;
+    font-size: 14px;
+  }
+  .lightbox-nav.prev { left: 8px; }
+  .lightbox-nav.next { right: 8px; }
+  .lightbox-close { top: -12px; right: -8px; }
 }
