@@ -139,7 +139,7 @@
       
       <!-- Controles invisíveis do carrossel de vídeos -->
       <input type="radio" name="carousel-videos" id="video-fechar" class="lb-radio" checked>
-      <!--<input type="radio" name="carousel-videos" id="video-1" class="lb-radio"> -->
+      <input type="radio" name="carousel-videos" id="video-1" class="lb-radio">
       <input type="radio" name="carousel-videos" id="video-2" class="lb-radio">
       <input type="radio" name="carousel-videos" id="video-3" class="lb-radio">
 
@@ -149,11 +149,10 @@
         <!-- Miniatura Vídeo 1 -->
         <label for="video-1" class="media-item">
           <!-- DICA: Se quiser mostrar o primeiro frame do seu vídeo como miniatura, use:
-               <video src="assets/videos/seu-video1.mp4#t=0.5" muted preload="metadata" class="media-real"></video> -->
+               <video src="https://www.youtube.com/watch?v=ke23PZ1hHNk" muted preload="metadata" class="media-real"></video> -->
           <div class="media-thumb is-video">
-            <div class="mini-cloud c1"></div>
-            <div class="mini-cloud c2"></div>
-            <!--<span class="mini-play" aria-hidden="true">▶</span> -->
+            <video src="https://www.youtube.com/watch?v=ke23PZ1hHNk" muted preload="metadata" class="media-real">
+            <span class="mini-play" aria-hidden="true">▶</span>
             <span class="media-label">Em Breve</span>
           </div>
         </label>
@@ -199,25 +198,16 @@
 
           <!-- Slide Grande Vídeo 1 -->
           <div class="lb-slide slide-1">
-            <label for="video-3" class="lightbox-nav prev" aria-label="Anterior">◀</label>
+            <!--<label for="video-3" class="lightbox-nav prev" aria-label="Anterior">◀</label>-->
             <div class="lightbox-stage">
               <!-- COLOQUE SEU VÍDEO AQUI (apague a div .media-thumb e descomente a tag <video> abaixo): -->
-              <!-- <video src="assets/videos/video1.mp4" controls preload="metadata"></video> -->
-              <div class="media-thumb is-video">
-                <div class="mini-cloud c1"></div>
-                <div class="mini-cloud c2"></div>
-                <span class="mini-play" aria-hidden="true">▶</span>
-                <span class="media-label">video1</span>
-                <div class="mini-hills">
-                  <div class="m-hill mh-back"></div>
-                  <div class="m-hill mh-mid"></div>
-                  <div class="m-hill mh-front"></div>
-                </div>
+              <!-- <video src="https://www.youtube.com/watch?v=ke23PZ1hHNk" controls preload="metadata"></video> -->
+              <iframe width="560" height="315" src="https://www.youtube.com/embed/ke23PZ1hHNk?si=_Hz3ZMBaNkW6O9nX" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
               </div>
             </div>
-            <label for="video-2" class="lightbox-nav next" aria-label="Próximo">▶</label>
+            <!--<label for="video-2" class="lightbox-nav next" aria-label="Próximo">▶</label>-->
             <div class="lightbox-footer">
-              <span class="lightbox-caption">Gameplay 1 — Primeiros passos</span>
+              <span class="lightbox-caption">Gameplay 1 — Demonstração</span>
               <span class="lightbox-counter">1 / 3</span>
             </div>
           </div>
