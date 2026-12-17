@@ -49,28 +49,25 @@
 
       <div class="support-grid">
         
-        <!-- Card 1: E-mail -->
-        <a href="mailto:contato@nollag.com" class="support-card">
+        <!-- Card 1: E-mail (Adicionado id="btn-email" e atualizado o mailto como fallback) -->
+        <a href="mailto:senacdofabricio@gmail.com" id="btn-email" class="support-card">
           <div class="support-icon-circle icon-email">
-            <!-- Substitua pelo caminho do seu ícone local -->
             <img src="assets/Gmail_icon.png" alt="Ícone E-mail">
           </div>
-          <span class="support-label">E-mail</span>
+          <span class="support-label" id="email-label">E-mail</span>
         </a>
 
         <!-- Card 2: Instagram -->
-        <a href="https://instagram.com" target="_blank" rel="noopener noreferrer" class="support-card">
+        <a href="https://www.instagram.com/nollagff/" target="_blank" rel="noopener noreferrer" class="support-card">
           <div class="support-icon-circle icon-instagram">
-            <!-- Substitua pelo caminho do seu ícone local -->
             <img src="assets/Instagram_icon.png" alt="Ícone Instagram">
           </div>
           <span class="support-label">Instagram</span>
         </a>
 
         <!-- Card 3: X(Twitter) -->
-        <a href="https://x.com" target="_blank" rel="noopener noreferrer" class="support-card">
+        <a href="https://x.com/Fabricio160425" target="_blank" rel="noopener noreferrer" class="support-card">
           <div class="support-icon-circle icon-x">
-            <!-- Substitua pelo caminho do seu ícone local -->
             <img src="assets/x_icon.png" alt="Ícone X (Twitter)">
           </div>
           <span class="support-label">X(Twitter)</span>
@@ -85,6 +82,32 @@
   <footer class="site-footer">
     <p>© 2026 Nollag. Todos os direitos reservados</p>
   </footer>
+
+  <!-- SCRIPT PARA COPIAR O E-MAIL -->
+  <script>
+    const btnEmail = document.getElementById('btn-email');
+    const emailLabel = document.getElementById('email-label');
+
+    btnEmail.addEventListener('click', function(event) {
+      // Impede que o navegador abra o aplicativo de e-mail ou mude de página
+      event.preventDefault();
+
+      const email = 'senacdofabricio@gmail.com';
+
+      // Copia o texto para a área de transferência (Ctrl+C)
+      navigator.clipboard.writeText(email).then(() => {
+        // Feedback visual temporário no texto do botão
+        emailLabel.textContent = 'Copiado!';
+        
+        // Volta ao texto original depois de 2 segundos
+        setTimeout(() => {
+          emailLabel.textContent = 'E-mail';
+        }, 2000);
+      }).catch(err => {
+        console.error('Erro ao copiar o e-mail: ', err);
+      });
+    });
+  </script>
 
 </body>
 </html>
