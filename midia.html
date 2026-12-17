@@ -4,7 +4,6 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Mídia — Broto</title>
-  <!-- Fontes do Google Fonts para o estilo fofo + pixelado -->
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@500;700;800&family=Silkscreen:wght@400;700&display=swap" rel="stylesheet">
@@ -12,7 +11,7 @@
 </head>
 <body>
 
-  <!-- CABEÇALHO (Com "Mídia" marcada como página ativa) -->
+  <!-- CABEÇALHO -->
   <header class="site-header">
     <a href="index.html" class="logo" aria-label="Página Inicial Broto">
       <img src="assets/logo/SVG/logo.svg" alt="Logo Broto">
@@ -41,86 +40,126 @@
     </nav>
   </header>
 
-  <!-- CONTEÚDO PRINCIPAL DA PÁGINA DE MÍDIA -->
+  <!-- CONTEÚDO PRINCIPAL -->
   <main class="main-container">
 
-    <!-- SEÇÃO 1: GALERIA DE FOTOS / CAPTURAS DE TELA -->
+    <!-- =========================================================
+         SEÇÃO 1: GALERIA DE FOTOS (COM CARROSSEL PURO CSS)
+         ========================================================= -->
     <section class="media-group-card" aria-label="Galeria de Fotos">
+      
+      <!-- Controles invisíveis do carrossel de fotos -->
+      <input type="radio" name="carousel-fotos" id="foto-fechar" class="lb-radio" checked>
+      <input type="radio" name="carousel-fotos" id="foto-1" class="lb-radio">
+      <input type="radio" name="carousel-fotos" id="foto-2" class="lb-radio">
+      <input type="radio" name="carousel-fotos" id="foto-3" class="lb-radio">
+
+      <!-- Grade de miniaturas -->
       <div class="media-grid">
         
-        <!-- Foto 1 -->
-        <article class="media-item">
-          <!-- 
-            DICA: Quando tiver as capturas do jogo, substitua a div .media-thumb por:
-            <img src="assets/foto1.png" alt="Broto explorando o campo" class="media-real">
-          -->
-          <div class="media-thumb">
-            <div class="mini-cloud c1"></div>
-            <div class="mini-cloud c2"></div>
-            <span class="media-label">foto1</span>
-            <div class="mini-hills">
-              <div class="m-hill mh-back"></div>
-              <div class="m-hill mh-mid"></div>
-              <div class="m-hill mh-front"></div>
+        <!-- Miniatura Foto 1 -->
+        <label for="foto-1" class="media-item">
+          <!-- DICA: Quando tiver a imagem real, use: <img src="assets/foto1.png" alt="Foto 1" class="media-real"> -->
+          <img src="assets/foto1.png" alt="Foto 1" class="media-real">
+        </label>
+
+        <!-- Miniatura Foto 2 -->
+        <label for="foto-2" class="media-item">
+          <img src="assets/foto1.png" alt="Foto 1" class="media-real">
+        </label>
+
+        <!-- Miniatura Foto 3 -->
+        <label for="foto-3" class="media-item">
+          <img src="assets/foto1.png" alt="Foto 1" class="media-real">
+        </label>
+
+      </div>
+
+      <!-- Modal Centralizado das Fotos -->
+      <div class="lightbox-overlay lb-fotos">
+        <label for="foto-fechar" class="lightbox-backdrop" aria-label="Fechar"></label>
+        
+        <div class="lightbox-modal">
+          <label for="foto-fechar" class="lightbox-close" aria-label="Fechar carrossel">✕</label>
+
+          <!-- Slide Grande 1 -->
+          <div class="lb-slide slide-1">
+            <label for="foto-3" class="lightbox-nav prev" aria-label="Anterior">◀</label>
+            <div class="lightbox-stage">
+              <!-- Substitua a div .media-thumb abaixo por: <img src="assets/foto1.png" alt="Foto 1"> -->
+              <div class="media-thumb">
+                <img src="assets/foto1.png" alt="Foto 1">
+              </div>
+            </div>
+            <label for="foto-2" class="lightbox-nav next" aria-label="Próximo">▶</label>
+            <div class="lightbox-footer">
+              <span class="lightbox-caption">Captura 1 — Explorando a floresta</span>
+              <span class="lightbox-counter">1 / 3</span>
             </div>
           </div>
-        </article>
 
-        <!-- Foto 2 -->
-        <article class="media-item">
-          <div class="media-thumb">
-            <div class="mini-cloud c1"></div>
-            <div class="mini-cloud c2"></div>
-            <span class="media-label">foto2</span>
-            <div class="mini-hills">
-              <div class="m-hill mh-back"></div>
-              <div class="m-hill mh-mid"></div>
-              <div class="m-hill mh-front"></div>
+          <!-- Slide Grande 2 -->
+          <div class="lb-slide slide-2">
+            <label for="foto-1" class="lightbox-nav prev" aria-label="Anterior">◀</label>
+            <div class="lightbox-stage">
+              <div class="media-thumb">
+                <img src="assets/foto1.png" alt="Foto 1">
+              </div>
+            </div>
+            <label for="foto-3" class="lightbox-nav next" aria-label="Próximo">▶</label>
+            <div class="lightbox-footer">
+              <span class="lightbox-caption">Captura 2 — Ruínas solares</span>
+              <span class="lightbox-counter">2 / 3</span>
             </div>
           </div>
-        </article>
 
-        <!-- Foto 3 -->
-        <article class="media-item">
-          <div class="media-thumb">
-            <div class="mini-cloud c1"></div>
-            <div class="mini-cloud c2"></div>
-            <span class="media-label">foto3</span>
-            <div class="mini-hills">
-              <div class="m-hill mh-back"></div>
-              <div class="m-hill mh-mid"></div>
-              <div class="m-hill mh-front"></div>
+          <!-- Slide Grande 3 -->
+          <div class="lb-slide slide-3">
+            <label for="foto-2" class="lightbox-nav prev" aria-label="Anterior">◀</label>
+            <div class="lightbox-stage">
+              <div class="media-thumb">
+                <img src="assets/foto1.png" alt="Foto 1">
+              </div>
+            </div>
+            <label for="foto-1" class="lightbox-nav next" aria-label="Próximo">▶</label>
+            <div class="lightbox-footer">
+              <span class="lightbox-caption">Captura 3 — Quebra-cabeça</span>
+              <span class="lightbox-counter">3 / 3</span>
             </div>
           </div>
-        </article>
 
+        </div>
       </div>
     </section>
 
-    <!-- SEÇÃO 2: GALERIA DE VÍDEOS / GAMEPLAYS -->
+    <!-- =========================================================
+         SEÇÃO 2: GALERIA DE VÍDEOS (COM CARROSSEL PURO CSS)
+         ========================================================= -->
     <section class="media-group-card" aria-label="Galeria de Vídeos">
+      
+      <!-- Controles invisíveis do carrossel de vídeos -->
+      <input type="radio" name="carousel-videos" id="video-fechar" class="lb-radio" checked>
+      <!--<input type="radio" name="carousel-videos" id="video-1" class="lb-radio"> -->
+      <input type="radio" name="carousel-videos" id="video-2" class="lb-radio">
+      <input type="radio" name="carousel-videos" id="video-3" class="lb-radio">
+
+      <!-- Grade de miniaturas de vídeos -->
       <div class="media-grid">
         
-        <!-- Vídeo 1 -->
-        <article class="media-item">
-          <!-- 
-            DICA: Para vídeos reais, você pode usar <video controls class="media-real"> ou <iframe> do YouTube
-          -->
+        <!-- Miniatura Vídeo 1 -->
+        <label for="video-1" class="media-item">
+          <!-- DICA: Se quiser mostrar o primeiro frame do seu vídeo como miniatura, use:
+               <video src="assets/videos/seu-video1.mp4#t=0.5" muted preload="metadata" class="media-real"></video> -->
           <div class="media-thumb is-video">
             <div class="mini-cloud c1"></div>
             <div class="mini-cloud c2"></div>
-            <span class="mini-play" aria-hidden="true">▶</span>
-            <span class="media-label">video1</span>
-            <div class="mini-hills">
-              <div class="m-hill mh-back"></div>
-              <div class="m-hill mh-mid"></div>
-              <div class="m-hill mh-front"></div>
-            </div>
+            <!--<span class="mini-play" aria-hidden="true">▶</span> -->
+            <span class="media-label">Em Breve</span>
           </div>
-        </article>
+        </label>
 
-        <!-- Vídeo 2 -->
-        <article class="media-item">
+        <!-- Miniatura Vídeo 2 -->
+        <!--<label for="video-2" class="media-item">
           <div class="media-thumb is-video">
             <div class="mini-cloud c1"></div>
             <div class="mini-cloud c2"></div>
@@ -132,10 +171,10 @@
               <div class="m-hill mh-front"></div>
             </div>
           </div>
-        </article>
+        </label>-->
 
-        <!-- Vídeo 3 -->
-        <article class="media-item">
+        <!-- Miniatura Vídeo 3 -->
+        <!--<label for="video-3" class="media-item">
           <div class="media-thumb is-video">
             <div class="mini-cloud c1"></div>
             <div class="mini-cloud c2"></div>
@@ -147,8 +186,93 @@
               <div class="m-hill mh-front"></div>
             </div>
           </div>
-        </article>
+        </label>-->
 
+      </div>
+
+      <!-- Modal Centralizado dos Vídeos -->
+      <div class="lightbox-overlay lb-videos">
+        <label for="video-fechar" class="lightbox-backdrop" aria-label="Fechar"></label>
+
+        <div class="lightbox-modal">
+          <label for="video-fechar" class="lightbox-close" aria-label="Fechar carrossel">✕</label>
+
+          <!-- Slide Grande Vídeo 1 -->
+          <div class="lb-slide slide-1">
+            <label for="video-3" class="lightbox-nav prev" aria-label="Anterior">◀</label>
+            <div class="lightbox-stage">
+              <!-- COLOQUE SEU VÍDEO AQUI (apague a div .media-thumb e descomente a tag <video> abaixo): -->
+              <!-- <video src="assets/videos/video1.mp4" controls preload="metadata"></video> -->
+              <div class="media-thumb is-video">
+                <div class="mini-cloud c1"></div>
+                <div class="mini-cloud c2"></div>
+                <span class="mini-play" aria-hidden="true">▶</span>
+                <span class="media-label">video1</span>
+                <div class="mini-hills">
+                  <div class="m-hill mh-back"></div>
+                  <div class="m-hill mh-mid"></div>
+                  <div class="m-hill mh-front"></div>
+                </div>
+              </div>
+            </div>
+            <label for="video-2" class="lightbox-nav next" aria-label="Próximo">▶</label>
+            <div class="lightbox-footer">
+              <span class="lightbox-caption">Gameplay 1 — Primeiros passos</span>
+              <span class="lightbox-counter">1 / 3</span>
+            </div>
+          </div>
+
+          <!-- Slide Grande Vídeo 2 -->
+          <div class="lb-slide slide-2">
+            <label for="video-1" class="lightbox-nav prev" aria-label="Anterior">◀</label>
+            <div class="lightbox-stage">
+              <!-- COLOQUE SEU VÍDEO 2 AQUI: -->
+              <!-- <video src="assets/videos/video2.mp4" controls preload="metadata"></video> -->
+              <div class="media-thumb is-video">
+                <div class="mini-cloud c1"></div>
+                <div class="mini-cloud c2"></div>
+                <span class="mini-play" aria-hidden="true">▶</span>
+                <span class="media-label">video2</span>
+                <div class="mini-hills">
+                  <div class="m-hill mh-back"></div>
+                  <div class="m-hill mh-mid"></div>
+                  <div class="m-hill mh-front"></div>
+                </div>
+              </div>
+            </div>
+            <label for="video-3" class="lightbox-nav next" aria-label="Próximo">▶</label>
+            <div class="lightbox-footer">
+              <span class="lightbox-caption">Gameplay 2 — Mecânica de energia</span>
+              <span class="lightbox-counter">2 / 3</span>
+            </div>
+          </div>
+
+          <!-- Slide Grande Vídeo 3 -->
+          <div class="lb-slide slide-3">
+            <label for="video-2" class="lightbox-nav prev" aria-label="Anterior">◀</label>
+            <div class="lightbox-stage">
+              <!-- COLOQUE SEU VÍDEO 3 AQUI: -->
+              <!-- <video src="assets/videos/video3.mp4" controls preload="metadata"></video> -->
+              <div class="media-thumb is-video">
+                <div class="mini-cloud c1"></div>
+                <div class="mini-cloud c2"></div>
+                <span class="mini-play" aria-hidden="true">▶</span>
+                <span class="media-label">video3</span>
+                <div class="mini-hills">
+                  <div class="m-hill mh-back"></div>
+                  <div class="m-hill mh-mid"></div>
+                  <div class="m-hill mh-front"></div>
+                </div>
+              </div>
+            </div>
+            <label for="video-1" class="lightbox-nav next" aria-label="Próximo">▶</label>
+            <div class="lightbox-footer">
+              <span class="lightbox-caption">Gameplay 3 — Puzzle da caixa</span>
+              <span class="lightbox-counter">3 / 3</span>
+            </div>
+          </div>
+
+        </div>
       </div>
     </section>
 
